@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-labelledby="title desc">
+  <title id="title">Susilkumar S — Full Stack Developer · AI Product Developer</title>
+  <desc id="desc">A terminal window introducing Susilkumar S: Full Stack Developer building AI-powered web and mobile products at ZenXAI, based in Coimbatore, India.</desc>
+  <defs>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#E9E4FF"/>
+      <stop offset="0.45" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#1F2230"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="mono" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0.12" cy="0" r="0.75">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="1" cy="1" r="0.6">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+    <clipPath id="card"><rect x="1" y="1" width="878" height="328" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .prompt { fill: #22D3EE; }
+    .cmd { fill: #F8FAFC; }
+    .muted { fill: #94A3B8; }
+    .arrow { fill: #A78BFA; }
+    .ln { opacity: 0; animation: show 0.45s ease-out forwards; }
+    .d1 { animation-delay: 0.2s; } .d2 { animation-delay: 0.9s; } .d3 { animation-delay: 1.3s; }
+    .d4 { animation-delay: 2.0s; } .d5 { animation-delay: 2.5s; } .d6 { animation-delay: 2.9s; }
+    .d7 { animation-delay: 3.5s; }
+    .cursor { animation: blink 1.05s steps(1) infinite; }
+    .orbit { transform-origin: 790px 128px; animation: spin 14s linear infinite; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .ln { animation: none; opacity: 1; }
+      .cursor, .orbit { animation: none; }
+    }
+  </style>
+
+  <!-- card background -->
+  <g clip-path="url(#card)">
+    <rect width="880" height="330" fill="#08090D"/>
+    <rect width="880" height="330" fill="url(#grid)"/>
+    <rect width="880" height="330" fill="url(#glowV)"/>
+    <rect width="880" height="330" fill="url(#glowC)"/>
+    <!-- title bar -->
+    <rect width="880" height="42" fill="#0D0F15"/>
+    <line x1="0" y1="42" x2="880" y2="42" stroke="#1F2230"/>
+    <circle cx="26" cy="21" r="6" fill="#FFFFFF" fill-opacity="0.14"/>
+    <circle cx="46" cy="21" r="6" fill="#FFFFFF" fill-opacity="0.14"/>
+    <circle cx="66" cy="21" r="6" fill="#FFFFFF" fill-opacity="0.14"/>
+    <text x="440" y="26" text-anchor="middle" class="mono muted" font-size="12">susilkumar@github: ~</text>
+  </g>
+  <rect x="1" y="1" width="878" height="328" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.2"/>
+
+  <!-- monogram -->
+  <g>
+    <g class="orbit">
+      <circle cx="790" cy="128" r="62" fill="none" stroke="#8B5CF6" stroke-opacity="0.35" stroke-dasharray="3 9"/>
+      <circle cx="790" cy="66" r="3.5" fill="#22D3EE"/>
+    </g>
+    <rect x="750" y="88" width="80" height="80" rx="20" fill="#0D0F15" stroke="url(#mono)" stroke-width="2"/>
+    <text x="790" y="139" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="url(#name)">SK</text>
+    <text x="790" y="218" text-anchor="middle" class="mono muted" font-size="11">Coimbatore, IN</text>
+  </g>
+
+  <!-- terminal lines -->
+  <g class="mono" font-size="15">
+    <text x="32" y="82" class="ln d1"><tspan class="prompt">~ $ </tspan><tspan class="cmd">whoami</tspan></text>
+  </g>
+  <text x="32" y="130" class="sans ln d2" font-size="42" font-weight="700" fill="url(#name)">Susilkumar S</text>
+  <text x="34" y="160" class="sans muted ln d3" font-size="17">Full Stack Developer · AI Product Developer</text>
+
+  <g class="mono" font-size="15">
+    <text x="32" y="206" class="ln d4"><tspan class="prompt">~ $ </tspan><tspan class="cmd">cat now.txt</tspan></text>
+    <text x="32" y="236" class="ln d5" font-size="14"><tspan class="arrow">→ </tspan><tspan class="cmd">building AI-powered web &amp; mobile products @ ZenXAI</tspan></text>
+    <text x="32" y="262" class="ln d6" font-size="14"><tspan class="arrow">→ </tspan><tspan class="muted">react · react native · node.js · typescript · postgresql</tspan></text>
+    <g class="ln d7">
+      <text x="32" y="302"><tspan class="prompt">~ $ </tspan></text>
+      <rect class="cursor" x="70" y="289" width="9" height="17" rx="1" fill="#22D3EE"/>
+    </g>
+  </g>
+</svg>
